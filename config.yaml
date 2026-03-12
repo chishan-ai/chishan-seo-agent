@@ -1,0 +1,36 @@
+# 持山 SEO Agent 配置文件
+# 编辑此文件以适配你的网站
+
+# 站点基本信息
+site:
+  name: "持山"                           # 你的站点/品牌名
+  url: "https://chishan-ai.com"          # 你的网站 URL
+  gsc_property: "sc-domain:chishan-ai.com"  # GSC 资源格式
+
+# 仪表盘品牌
+dashboard:
+  title: "持山 SEO Intelligence"
+  primary_color: "#22d3ee"
+  footer: "持山 SEO Agent — Powered by Claude Code"
+
+# 受众与内容风格
+audience:
+  primary: "AI 创业者和技术团队"           # 你的目标受众
+  industry: "AI/SaaS"                     # 你的行业
+  content_tone: "专业务实"                 # 内容风格
+
+# SEO 参数
+seo:
+  gap_zone_min: 5                         # 缺口区间下限
+  gap_zone_max: 20                        # 缺口区间上限
+  lookback_days: 90                       # 回溯天数
+  top_keywords: 10                        # 分析的关键词数量
+
+# 竞争对手配置
+competitors:
+  high_authority_domains:                 # 你所在行业的高权重域名
+    - "hubspot.com"
+    - "semrush.com"
+    - "ahrefs.com"
+  location_code: 2840                     # DataForSEO 地区码（2840=美国）
+  language_code: "en"

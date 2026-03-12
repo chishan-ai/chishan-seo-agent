@@ -1,0 +1,12 @@
+.env
+credentials.json
+client_secret_*.json
+token.pickle
+.venv/
+venv/
+__pycache__/
+*.pyc
+reports/*.md
+reports/*.json
+reports/*.html
+drafts/*.md

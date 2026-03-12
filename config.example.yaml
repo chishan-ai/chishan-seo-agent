@@ -1,0 +1,49 @@
+# 持山 SEO Agent 配置模板
+# 复制此文件为 config.yaml 并填入你的信息
+# cp config.example.yaml config.yaml
+
+# ─── 站点基本信息 ───────────────────────────────────────────────────────────
+# 这些是你的网站核心信息，所有脚本和报告都会引用
+site:
+  name: "你的品牌名"                       # 例如："持山"、"TechBlog"
+  url: "https://your-site.com"            # 你的网站完整 URL
+  gsc_property: "sc-domain:your-site.com" # Google Search Console 资源
+                                          # 域名资源格式：sc-domain:your-site.com
+                                          # URL 前缀格式：https://your-site.com/
+
+# ─── 仪表盘品牌 ─────────────────────────────────────────────────────────────
+# 控制生成的 HTML 仪表盘外观
+dashboard:
+  title: "你的品牌 SEO Intelligence"       # 仪表盘标题
+  primary_color: "#22d3ee"                 # 主题色（十六进制）
+  footer: "你的品牌 — Powered by Claude Code"  # 页脚文字
+
+# ─── 受众与内容风格 ─────────────────────────────────────────────────────────
+# 影响内容计划中的标题模板和写作建议
+audience:
+  primary: "你的目标受众描述"               # 例如："AI 创业者和技术团队"
+  industry: "你的行业"                     # 例如："AI/SaaS"、"电商"、"教育"
+  content_tone: "你的内容风格"              # 例如："专业务实"、"轻松幽默"
+
+# ─── SEO 参数 ───────────────────────────────────────────────────────────────
+# 控制缺口分析的筛选逻辑
+seo:
+  gap_zone_min: 5                         # 缺口区间下限（排名位置）
+  gap_zone_max: 20                        # 缺口区间上限（排名位置）
+  lookback_days: 90                       # GSC 数据回溯天数
+  top_keywords: 10                        # 每次分析的关键词数量
+
+# ─── 竞争对手配置 ───────────────────────────────────────────────────────────
+# 用于竞争情报分析
+competitors:
+  high_authority_domains:                 # 你所在行业的高权重域名
+    - "example1.com"                      # 添加你的主要竞争对手
+    - "example2.com"
+    - "example3.com"
+  location_code: 2840                     # DataForSEO 地区码
+                                          # 2840 = 美国
+                                          # 2156 = 中国
+                                          # 2392 = 日本
+                                          # 完整列表：https://docs.dataforseo.com/v3/appendix/locations
+  language_code: "en"                     # 搜索语言代码
+                                          # "en" = 英语, "zh" = 中文, "ja" = 日语
